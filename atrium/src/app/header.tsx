@@ -27,7 +27,9 @@ export function Header() {
         <div className="flex gap-4">
           <Link href="/" className="hover:underline">All Auctions</Link>
           <Link href="/bids/create" className="hover:underline">Create Auction</Link>
-          <Link href="/auctions" className="hover:underline">My Auctions</Link>
+          <Link href="/auctions" className="hover:underline">My Profile</Link>
+          <Link href="/people" className="hover:underline">Collaborate</Link>
+          <Link href="/chat" className="hover:underline">Messages</Link>
         </div>
 
         {/* Right side: notifications + auth */}
